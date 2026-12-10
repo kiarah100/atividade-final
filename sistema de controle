@@ -40,6 +40,6 @@ CREATE TABLE distribuicao_saida (
     id_item INT NOT NULL,
     quantidade_entregue INT NOT NULL CHECK (quantidade_entregue > 0),
     data_entrega DATE NOT NULL,
-    CONSTRAINT fk_distribuicao_familia FOREIGN KEY (id_familia) REFERENCES familia(id_familia),
+    CONSTRAINT fk_distribuicao_familia FOREIGN KEY (id_familia) REFERENCES       familia(id_familia),
     CONSTRAINT fk_distribuicao_item FOREIGN KEY (id_item) REFERENCES item(id_item)
 );
