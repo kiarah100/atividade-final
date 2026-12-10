@@ -5,3 +5,12 @@ CREATE TABLE doador (
     telefone VARCHAR(20) NOT NULL,
     email VARCHAR(100) 
 );
+
+CREATE TABLE familia (
+    id_familia SERIAL PRIMARY KEY,
+    responsavel VARCHAR(100) NOT NULL,
+    cpf_responsavel VARCHAR(14) NOT NULL,
+    endereco VARCHAR(200) NOT NULL,
+    quantidade_membros INT NOT NULL,
+    renda_familiar DECIMAL(10, 2) NOT NULL
+);
