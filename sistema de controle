@@ -22,3 +22,11 @@ CREATE TABLE item (
     unidade_medida VARCHAR(20) NOT NULL,
     quantidade_estoque INT NOT NULL 
 );
+
+CREATE TABLE doacao_entrada (
+    id_doacao SERIAL PRIMARY KEY,
+    id_doador INT NOT NULL,
+    id_item INT NOT NULL,
+    quantidade_doada INT NOT NULL,
+    data_doacao DATE NOT NULL
+);
