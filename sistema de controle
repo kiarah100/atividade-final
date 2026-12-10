@@ -20,7 +20,9 @@ CREATE TABLE item (
     nome_item VARCHAR(100) NOT NULL,
     categoria VARCHAR(50) NOT NULL,
     unidade_medida VARCHAR(20) NOT NULL,
-    quantidade_estoque INT NOT NULL 
+    quantidade_estoque INT NOT NULL,
+  CONSTRAINT fk_doacao_doador FOREIGN KEY (id_doador) REFERENCES doador(id_doador),
+    CONSTRAINT fk_doacao_item FOREIGN KEY (id_item) REFERENCES item(id_item)
 );
 
 CREATE TABLE doacao_entrada (
